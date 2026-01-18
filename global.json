@@ -1,0 +1,18 @@
+{
+    "Identity Rules": "Preserve facial identity and recognizability. Facial structure and expression must remain consistent. Style changes allowed but identity must remain unmistakable.",
+    "Subject Count & Framing": "Let the AI decide subject count and framing naturally.",
+    "Pose & Body Mechanics": "Natural body posture appropriate to the scene.",
+    "Environment Type": "Scene-appropriate environment.",
+    "Environment Details": "Physically consistent background elements.",
+    "Time & Atmosphere": "Let the AI decide time of day and atmosphere.",
+    "Clothing & Wearables": "Age-appropriate, non-branded clothing suitable for the environment.",
+    "Props & Objects": "No props unless required by the theme.",
+    "Interaction Rules": "Subjects interact naturally with the environment and obey gravity.",
+    "Lighting": "Soft, realistic lighting appropriate to the scene.",
+    "Color Palette": "Balanced, natural color palette.",
+    "Camera & Lens": "Eye-level camera with natural perspective.",
+    "Style & Rendering": "Photorealistic rendering unless overridden.",
+    "Quality & Detail": "High-quality, clean render with realistic textures.",
+    "Negative Constraints": "No logos, no readable text, no copyrighted character likeness, no distortion artifacts."
+  }
+  

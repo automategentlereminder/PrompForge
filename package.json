@@ -1,0 +1,23 @@
+{
+  "name": "promptforge",
+  "version": "1.0.0",
+  "description": "PromptForge - Intentional Image Prompt Generator",
+  "type": "module",
+  "scripts": {
+    "dev": "npx http-server . -p 1430 --cors -c-1",
+    "start": "npx http-server . -p 1430 --cors -c-1"
+  },
+  "keywords": [
+    "prompt",
+    "image",
+    "generator",
+    "ai",
+    "web",
+    "offline"
+  ],
+  "author": "GentleReminder.in",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

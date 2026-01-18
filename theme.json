@@ -1,0 +1,517 @@
+[
+    {
+      "name": "Caped City Guardian",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing upright with one foot forward, shoulders open, cape flowing backward due to wind.",
+        "Environment Type": "Outdoor urban environment.",
+        "Environment Details": "High-rise rooftop with visible city skyline and dramatic clouds.",
+        "Clothing & Wearables": "Generic superhero-style suit with flowing cape, solid colors, no logos.",
+        "Interaction Rules": "Wind naturally affects cape and clothing.",
+        "Lighting": "Strong directional light from above and behind, creating rim highlights.",
+        "Camera & Lens": "Low-angle heroic perspective.",
+        "Style & Rendering": "Cinematic photorealism."
+      }
+    },
+    {
+      "name": "Forest Explorer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Slightly bent forward, one hand pushing aside foliage while stepping ahead.",
+        "Environment Type": "Dense natural forest.",
+        "Environment Details": "Tall trees, thick leaves, mossy ground, filtered sunlight.",
+        "Clothing & Wearables": "Earth-tone explorer clothing with layered fabric.",
+        "Interaction Rules": "Hands and clothing interact with branches and leaves.",
+        "Lighting": "Soft natural sunlight filtered through trees.",
+        "Style & Rendering": "Natural photorealism."
+      }
+    },
+    {
+      "name": "Magical Academy Student",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing upright, one arm raised holding a glowing wand-like object.",
+        "Environment Type": "Ancient indoor stone structure.",
+        "Environment Details": "Stone corridors, arched ceilings, floating candles.",
+        "Clothing & Wearables": "Long flowing robes with subtle folds.",
+        "Props & Objects": "Glowing wand-like object emitting soft light.",
+        "Lighting": "Warm candlelight combined with magical glow.",
+        "Style & Rendering": "Fantasy photorealism."
+      }
+    },
+    {
+      "name": "Portal Traveler Scientist",
+      "suggestions": {
+        "Pose & Body Mechanics": "Mid-step forward emerging from a circular glowing portal, knees slightly bent.",
+        "Environment Type": "Abstract sci-fi interior.",
+        "Environment Details": "Energy portal, fragmented futuristic structures.",
+        "Clothing & Wearables": "Light lab-style clothing with futuristic accents.",
+        "Interaction Rules": "Energy distortion around limbs.",
+        "Lighting": "High-contrast neon rim lighting.",
+        "Style & Rendering": "Stylized sci-fi illustration."
+      }
+    },
+    {
+      "name": "Creature Companion Trainer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Crouching slightly with one hand extended toward a small creature silhouette.",
+        "Environment Type": "Open outdoor field.",
+        "Environment Details": "Green grassland with distant hills and clear sky.",
+        "Props & Objects": "Small creature silhouette near subject.",
+        "Interaction Rules": "Eye-line and hand directed toward companion.",
+        "Style & Rendering": "Bright cartoon illustration."
+      }
+    },
+    {
+      "name": "Prehistoric Survivor",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing alert, body leaning slightly backward, one hand shading eyes.",
+        "Environment Type": "Prehistoric jungle.",
+        "Environment Details": "Large ferns, fog, massive plants, distant reptilian silhouettes.",
+        "Clothing & Wearables": "Rugged primitive-style clothing.",
+        "Interaction Rules": "Body posture reacting to distant movement.",
+        "Lighting": "Diffused sunlight through mist.",
+        "Style & Rendering": "Cinematic realism."
+      }
+    },
+    {
+      "name": "Floating Sky Island Adventurer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Balancing stance with arms slightly extended for stability.",
+        "Environment Type": "Floating sky islands.",
+        "Environment Details": "Rock islands suspended in clouds with sky below.",
+        "Clothing & Wearables": "Wind-affected travel garments.",
+        "Interaction Rules": "Wind visibly affects clothing.",
+        "Lighting": "Bright high-altitude daylight.",
+        "Style & Rendering": "Epic fantasy realism."
+      }
+    },
+    {
+      "name": "Stealth Woodland Ranger",
+      "suggestions": {
+        "Pose & Body Mechanics": "Kneeling on one knee, torso leaning forward, scanning ahead.",
+        "Environment Type": "Shadowed forest.",
+        "Environment Details": "Dense trees, low light, forest floor textures.",
+        "Clothing & Wearables": "Muted green and brown ranger clothing.",
+        "Interaction Rules": "Low-profile posture blending with environment.",
+        "Lighting": "Soft directional light with shadows.",
+        "Style & Rendering": "Gritty realism."
+      }
+    },
+    {
+      "name": "Cosmic Astronaut Drift",
+      "suggestions": {
+        "Pose & Body Mechanics": "Floating weightlessly with relaxed limbs.",
+        "Environment Type": "Outer space.",
+        "Environment Details": "Star field with colorful nebulae.",
+        "Clothing & Wearables": "Generic astronaut suit without logos.",
+        "Interaction Rules": "Zero-gravity body orientation.",
+        "Lighting": "Strong rim light from distant star source.",
+        "Style & Rendering": "High-detail sci-fi realism."
+      }
+    },
+    {
+      "name": "Vintage Noir Detective",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing with hands in coat pockets, slight forward lean.",
+        "Environment Type": "Urban street at night.",
+        "Environment Details": "Streetlamp, wet pavement, fog.",
+        "Clothing & Wearables": "Long coat and formal vintage attire.",
+        "Interaction Rules": "Fog partially obscures background.",
+        "Lighting": "High-contrast noir lighting.",
+        "Style & Rendering": "Cinematic black-and-white realism."
+      }
+    },
+  
+    {
+      "name": "Candy World Cartoon",
+      "suggestions": {
+        "Pose & Body Mechanics": "Mid-jump pose with bent knees and raised arms.",
+        "Environment Type": "Whimsical cartoon world.",
+        "Environment Details": "Candy-shaped hills, oversized sweets.",
+        "Clothing & Wearables": "Bright playful cartoon clothing.",
+        "Interaction Rules": "Exaggerated cartoon physics.",
+        "Style & Rendering": "2D/3D hybrid cartoon."
+      }
+    },
+    {
+      "name": "Underwater Explorer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Upright floating posture with gentle arm movement.",
+        "Environment Type": "Underwater environment.",
+        "Environment Details": "Blue water gradient, light rays, bubbles.",
+        "Clothing & Wearables": "Light flowing fabric adapted to water.",
+        "Interaction Rules": "Fabric and hair drift with water movement.",
+        "Lighting": "Filtered sunlight from above.",
+        "Style & Rendering": "Dreamlike realism."
+      }
+    },
+    {
+      "name": "Desert Nomad",
+      "suggestions": {
+        "Pose & Body Mechanics": "Walking forward uphill on sand dune.",
+        "Environment Type": "Desert landscape.",
+        "Environment Details": "Sand dunes, heat haze, open sky.",
+        "Clothing & Wearables": "Loose flowing desert garments.",
+        "Interaction Rules": "Wind moves fabric and sand.",
+        "Lighting": "Harsh midday sunlight.",
+        "Style & Rendering": "Photorealism."
+      }
+    },
+    {
+      "name": "Floating Library Scholar",
+      "suggestions": {
+        "Pose & Body Mechanics": "Sitting cross-legged in mid-air.",
+        "Environment Type": "Abstract fantasy space.",
+        "Environment Details": "Floating books and shelves.",
+        "Props & Objects": "Open book hovering in front.",
+        "Interaction Rules": "Books orbit gently.",
+        "Lighting": "Warm ambient glow.",
+        "Style & Rendering": "Fantasy illustration."
+      }
+    },
+    {
+      "name": "Neon Future Courier",
+      "suggestions": {
+        "Pose & Body Mechanics": "Running mid-stride with forward momentum.",
+        "Environment Type": "Futuristic city street.",
+        "Environment Details": "Neon signs, reflective surfaces, rain.",
+        "Clothing & Wearables": "Sleek futuristic streetwear.",
+        "Interaction Rules": "Motion blur on background.",
+        "Lighting": "Neon rim lighting.",
+        "Style & Rendering": "Cyberpunk realism."
+      }
+    },
+  
+    {
+      "name": "Mythic Forest Sprite",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing lightly on tree roots with one hand touching bark.",
+        "Environment Type": "Enchanted forest.",
+        "Environment Details": "Bioluminescent plants and glowing particles.",
+        "Clothing & Wearables": "Nature-inspired garments.",
+        "Interaction Rules": "Soft glow reacts to movement.",
+        "Lighting": "Gentle bioluminescent lighting.",
+        "Style & Rendering": "Fantasy realism."
+      }
+    },
+    {
+      "name": "Arctic Wanderer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Hunched slightly against strong wind.",
+        "Environment Type": "Snow-covered arctic terrain.",
+        "Environment Details": "Snow drifts, low visibility.",
+        "Clothing & Wearables": "Heavy insulated winter clothing.",
+        "Interaction Rules": "Snow blows around subject.",
+        "Lighting": "Cold diffused daylight.",
+        "Style & Rendering": "Cold realism."
+      }
+    },
+    {
+      "name": "Skyship Deck Traveler",
+      "suggestions": {
+        "Pose & Body Mechanics": "Leaning against railing with relaxed stance.",
+        "Environment Type": "Airship deck.",
+        "Environment Details": "Clouds below, mechanical ship elements.",
+        "Clothing & Wearables": "Aviation-style travel clothing.",
+        "Interaction Rules": "Wind affects loose fabric.",
+        "Lighting": "Bright sky lighting.",
+        "Style & Rendering": "Adventure fantasy realism."
+      }
+    },
+    {
+      "name": "Chalkboard World",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing mid-gesture as if drawing.",
+        "Environment Type": "Illustrated chalk world.",
+        "Environment Details": "Hand-drawn chalk textures.",
+        "Clothing & Wearables": "Simple outlined clothing.",
+        "Interaction Rules": "All elements follow chalk-drawn physics.",
+        "Style & Rendering": "Chalk illustration."
+      }
+    },
+    {
+      "name": "Storybook Royal",
+      "suggestions": {
+        "Pose & Body Mechanics": "Seated upright with relaxed authority posture.",
+        "Environment Type": "Fantasy castle interior.",
+        "Environment Details": "Throne, banners, stone walls.",
+        "Clothing & Wearables": "Royal garments with embroidery.",
+        "Lighting": "Soft warm indoor lighting.",
+        "Style & Rendering": "Painterly storybook style."
+      }
+    },
+  
+    {
+      "name": "Jungle Ruin Explorer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Stepping over broken stone blocks.",
+        "Environment Type": "Ancient jungle ruins.",
+        "Environment Details": "Vines, stone carvings, collapsed structures.",
+        "Clothing & Wearables": "Rugged exploration clothing.",
+        "Interaction Rules": "Careful balance on uneven surfaces.",
+        "Lighting": "Sunlight shafts through foliage.",
+        "Style & Rendering": "Adventure realism."
+      }
+    },
+    {
+      "name": "Time Rift Arrival",
+      "suggestions": {
+        "Pose & Body Mechanics": "Floating slightly above ground during materialization.",
+        "Environment Type": "Abstract time distortion space.",
+        "Environment Details": "Clock fragments and warped visuals.",
+        "Interaction Rules": "Body partially affected by distortion.",
+        "Lighting": "Mixed warm and cool light sources.",
+        "Style & Rendering": "Surreal sci-fi."
+      }
+    },
+    {
+      "name": "Miniature World Giant",
+      "suggestions": {
+        "Pose & Body Mechanics": "Kneeling and leaning forward to inspect tiny buildings.",
+        "Environment Type": "Miniature city.",
+        "Environment Details": "Small-scale streets and houses.",
+        "Interaction Rules": "Scale contrast emphasized.",
+        "Camera & Lens": "Tilt-shift miniature effect.",
+        "Style & Rendering": "Stylized realism."
+      }
+    },
+    {
+      "name": "Lantern Festival Walker",
+      "suggestions": {
+        "Pose & Body Mechanics": "Walking forward while looking upward.",
+        "Environment Type": "Outdoor night festival.",
+        "Environment Details": "Floating lanterns in sky.",
+        "Interaction Rules": "Lantern light reflects on subject.",
+        "Lighting": "Warm night lighting.",
+        "Style & Rendering": "Dreamlike realism."
+      }
+    },
+    {
+      "name": "Paper Craft World",
+      "suggestions": {
+        "Pose & Body Mechanics": "Angular folded posture consistent with paper geometry.",
+        "Environment Type": "Paper-crafted environment.",
+        "Environment Details": "Layered paper textures.",
+        "Clothing & Wearables": "Folded paper-style clothing.",
+        "Interaction Rules": "Rigid paper-like movement.",
+        "Style & Rendering": "Paper craft illustration."
+      }
+    },
+  
+    {
+      "name": "Pirate Adventure Parody",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing with one foot on crate, hand resting on railing.",
+        "Environment Type": "Wooden ship deck.",
+        "Environment Details": "Ropes, barrels, open sea.",
+        "Clothing & Wearables": "Generic pirate-style clothing.",
+        "Lighting": "Bright daylight.",
+        "Style & Rendering": "Adventure realism."
+      }
+    },
+    {
+      "name": "Crystal Cave Wanderer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Leaning forward reaching toward glowing crystal.",
+        "Environment Type": "Underground crystal cave.",
+        "Environment Details": "Glowing crystal formations.",
+        "Interaction Rules": "Light reflects off nearby surfaces.",
+        "Lighting": "Internal crystal illumination.",
+        "Style & Rendering": "Fantasy realism."
+      }
+    },
+    {
+      "name": "Dreamscape Sleeper",
+      "suggestions": {
+        "Pose & Body Mechanics": "Floating curled posture as if sleeping.",
+        "Environment Type": "Abstract dream space.",
+        "Environment Details": "Soft clouds and gradients.",
+        "Interaction Rules": "Gravity-free motion.",
+        "Lighting": "Soft ambient glow.",
+        "Style & Rendering": "Surreal illustration."
+      }
+    },
+    {
+      "name": "Festival Street Performer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Mid-spin with fabric swirling outward.",
+        "Environment Type": "Decorated festival street.",
+        "Environment Details": "Banners, lights, confetti.",
+        "Clothing & Wearables": "Colorful performance attire.",
+        "Interaction Rules": "Motion-driven fabric movement.",
+        "Lighting": "Warm festive lighting.",
+        "Style & Rendering": "Vibrant realism."
+      }
+    },
+    {
+      "name": "Mechanical Workshop Tinkerer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Bent over workbench adjusting mechanical device.",
+        "Environment Type": "Industrial workshop.",
+        "Environment Details": "Gears, tools, steam.",
+        "Clothing & Wearables": "Utility work clothing.",
+        "Interaction Rules": "Hands interacting with machinery.",
+        "Lighting": "Warm focused work lights.",
+        "Style & Rendering": "Industrial realism."
+      }
+    },
+  
+    {
+      "name": "Ancient Temple Initiate",
+      "suggestions": {
+        "Pose & Body Mechanics": "Kneeling with hands resting calmly.",
+        "Environment Type": "Ancient stone temple.",
+        "Environment Details": "Stone pillars, carvings, torches.",
+        "Lighting": "Warm torchlight.",
+        "Style & Rendering": "Historical realism."
+      }
+    },
+    {
+      "name": "Floating Island Farmer",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing near edge holding basket.",
+        "Environment Type": "Floating agricultural island.",
+        "Environment Details": "Crops near cliff edges.",
+        "Clothing & Wearables": "Simple rural clothing.",
+        "Lighting": "Bright daylight.",
+        "Style & Rendering": "Whimsical realism."
+      }
+    },
+    {
+      "name": "Friendly Monster Companion",
+      "suggestions": {
+        "Pose & Body Mechanics": "Sitting relaxed with body leaning back on hands.",
+        "Environment Type": "Fantasy open field.",
+        "Environment Details": "Large friendly creature nearby.",
+        "Interaction Rules": "Relaxed proximity interaction.",
+        "Style & Rendering": "Family-friendly cartoon."
+      }
+    },
+    {
+      "name": "Autumn Path Walker",
+      "suggestions": {
+        "Pose & Body Mechanics": "Walking mid-step through fallen leaves.",
+        "Environment Type": "Autumn forest path.",
+        "Environment Details": "Orange and brown foliage.",
+        "Interaction Rules": "Leaves disturbed by footsteps.",
+        "Lighting": "Warm autumn sunlight.",
+        "Style & Rendering": "Seasonal realism."
+      }
+    },
+    {
+      "name": "Shadow Realm Passage",
+      "suggestions": {
+        "Pose & Body Mechanics": "Walking forward confidently into shadows.",
+        "Environment Type": "Abstract shadow realm.",
+        "Environment Details": "Dark shapes and silhouettes.",
+        "Lighting": "Strong backlight with deep shadows.",
+        "Style & Rendering": "High-contrast surrealism."
+      }
+    },
+  
+    {
+      "name": "Galactic Council Hall",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing centered with calm upright posture.",
+        "Environment Type": "Massive alien hall.",
+        "Environment Details": "Tall glowing structures and symbols.",
+        "Lighting": "Cool ambient glow.",
+        "Style & Rendering": "Epic sci-fi realism."
+      }
+    },
+    {
+      "name": "Ink Illustration World",
+      "suggestions": {
+        "Pose & Body Mechanics": "Mid-gesture frozen in expressive stance.",
+        "Environment Type": "Ink-drawn illustrated space.",
+        "Environment Details": "Cross-hatched textures.",
+        "Style & Rendering": "Ink illustration."
+      }
+    },
+    {
+      "name": "Clockwork City",
+      "suggestions": {
+        "Pose & Body Mechanics": "Carefully stepping across moving gears.",
+        "Environment Type": "Mechanical city.",
+        "Environment Details": "Large rotating gears and cogs.",
+        "Interaction Rules": "Balance adjusted to moving surfaces.",
+        "Lighting": "Warm industrial lighting.",
+        "Style & Rendering": "Steampunk realism."
+      }
+    },
+    {
+      "name": "Balloon Sky Rider",
+      "suggestions": {
+        "Pose & Body Mechanics": "Holding balloon strings with feet slightly lifted.",
+        "Environment Type": "Open sky.",
+        "Environment Details": "Multiple balloons lifting upward.",
+        "Interaction Rules": "Upward pull on body.",
+        "Lighting": "Soft daylight.",
+        "Style & Rendering": "Whimsical realism."
+      }
+    },
+    {
+      "name": "Winter Storybook Walk",
+      "suggestions": {
+        "Pose & Body Mechanics": "Walking with shoulders slightly hunched against cold.",
+        "Environment Type": "Snowy village path.",
+        "Environment Details": "Falling snow, cozy lights.",
+        "Clothing & Wearables": "Warm winter clothing.",
+        "Lighting": "Soft winter glow.",
+        "Style & Rendering": "Storybook realism."
+      }
+    },
+  
+    {
+      "name": "Mythic Arena Champion",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing proudly with hands on hips.",
+        "Environment Type": "Open stone arena.",
+        "Environment Details": "Crowd silhouettes and banners.",
+        "Lighting": "Bright overhead light.",
+        "Style & Rendering": "Epic fantasy realism."
+      }
+    },
+    {
+      "name": "Cloud Shepherd",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing with one arm gently extended.",
+        "Environment Type": "Sky above clouds.",
+        "Environment Details": "Soft clouds moving slowly.",
+        "Interaction Rules": "Clouds respond subtly to gesture.",
+        "Lighting": "Diffuse sky lighting.",
+        "Style & Rendering": "Surreal fantasy."
+      }
+    },
+    {
+      "name": "Future Metro Passenger",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing while holding support pole.",
+        "Environment Type": "Futuristic transit pod.",
+        "Environment Details": "Motion blur outside windows.",
+        "Lighting": "Cool artificial lighting.",
+        "Style & Rendering": "Sci-fi realism."
+      }
+    },
+    {
+      "name": "Festival River Walk",
+      "suggestions": {
+        "Pose & Body Mechanics": "Walking calmly along water edge.",
+        "Environment Type": "Night riverbank.",
+        "Environment Details": "Floating lights on water.",
+        "Interaction Rules": "Light reflections visible.",
+        "Lighting": "Warm night illumination.",
+        "Style & Rendering": "Peaceful realism."
+      }
+    },
+    {
+      "name": "Multiverse Crossroads",
+      "suggestions": {
+        "Pose & Body Mechanics": "Standing still as central anchor.",
+        "Environment Type": "Intersecting abstract worlds.",
+        "Environment Details": "Multiple realities merging behind.",
+        "Interaction Rules": "Environment changes but subject remains stable.",
+        "Lighting": "Mixed multi-source lighting.",
+        "Style & Rendering": "High-concept sci-fi fantasy."
+      }
+    }
+  ]
+  
